@@ -1,0 +1,41 @@
+name: smartspend
+description: Gestionnaire de budget intelligent avec IA
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # HTTP Client
+  dio: ^5.4.3+1
+
+  # Storage (fonctionne Web + Mobile)
+  shared_preferences: ^2.2.3
+
+  # Notifications (mobile seulement)
+  flutter_local_notifications: ^17.2.2
+
+  # Charts
+  fl_chart: ^0.68.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
